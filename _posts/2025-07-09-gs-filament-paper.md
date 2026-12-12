@@ -1,7 +1,7 @@
 ---
 title: "Product-stabilized filamentation by human glutamine synthetase allosterically tunes metabolic activity"
 author: greene-eric
-publication: true
+publication: false
 journal: "bioRxiv"
 citation: "2025"
 doi: "https://doi.org/10.1101/2025.07.04.663231"

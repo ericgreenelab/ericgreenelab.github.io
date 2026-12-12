@@ -74,11 +74,11 @@ alkabbani-haneen:
 
 bautista-andrew:
   name:        Andrew Bautista (he/him)
-  bio:         2nd year M.S. Student in Chemistry (conc in Biochemistry)
+  bio:         Glutamine synthetase biochemist (M.S.)
   fullbio:     "Andrew is pursuing his Master's degree in Biochemistry studying the mechanism behind posttranslational modification dependent inhibition of bacterial glutamine synthetase. Andrew received a B.S. with summa cum laude honors in Biochemistry from SF State in 2024 and, after excelling at protein biochemistry in his coursework, opted to pursue a graduate degree in the Greene lab. "
   avatar:      /assets/images/Bautista.jpg
   member:      true
-  current:     true
+  current:     false
 
 domingo-jerrade:
   name:        Jerrade Domingo (he/him)
@@ -116,7 +116,7 @@ gurung-lucky:
 
 hernandez-emily:
   name:        Emily Hernandez (she/her)
-  bio:         2nd year M.S. Student in Chemistry (conc in Biochemistry)
+  bio:         Tau amyloid structural biologist (M.S.)
   fullbio:     "Emily is a First Gen Latina, and second year Master's Student. Emily received her Bachelor's of Science in Biochemistry with a minor in Race and Resistance at San Francisco State University. During her undergraduate career she completed biochemistry research with Dr. Greene in the Greene lab.
   
   
@@ -124,7 +124,8 @@ hernandez-emily:
   "
   avatar:      /assets/images/Hernandez.jpg
   member:      true
-  current:     true
+  current:     false
+  next:        Laboratory Specialist, Condello Lab, UCSF
 
 jacobs-rowan:
   name:        Rowan Jacobs (he/him)
@@ -150,7 +151,7 @@ In his free time, Patrick enjoys going on hikes, exploring the city, traveling, 
 
 tecson-markus:
   name:        Markus Tecson (he/him)
-  bio:         2nd year M.S. Student in Chemistry (conc in Biochemistry)
+  bio:         Human glutamine synthetase biochemist (M.S.)
   fullbio:     "Markus is interested in using a combination of biochemical, biophysical, and computational techniques to explore how changes to a conserved interface in Human Glutamine Synthetase impacts oligomerization and activity. This enzyme plays a key role in both cancer and neurodegenerative diseases, making the discoveries especially exciting for future therapies. In addition to being an SF State Scholar, Markus is a joint NIH Bridges to Doctorates Fellow and Genentech Foundation MS Scholar.
 
 
@@ -160,7 +161,8 @@ tecson-markus:
      "
   avatar:      /assets/images/Tecson.jpg
   member:      true
-  current:     true
+  current:     false
+  next:        Research Associate, CxT Discovery
 
 von-Merta-Sustarich-Michelle:
   name:        Michelle Von Merta-Sustarich (she/her)
@@ -216,6 +218,33 @@ schlauraff-john:
   name:        John Schlauraff
   bio:         Sophomore Undergraduate
   fullbio:     "John is a sophomore undergraduate working on glutamine synthetase disease mutations."
+  avatar:      /assets/images/404cat.jpg
+  member:      true
+  current:     true
+
+# DRAFT: written from Dr. Greene's notes; student has not reviewed
+jain-ishika:
+  name:        Ishika Jain
+  bio:         M.S. Student in Chemistry (conc in Biochemistry)
+  fullbio:     "Ishika leads the lab's argininosuccinate synthetase 1 (ASS1) group, which studies how this urea cycle enzyme is regulated. Before joining the Greene Lab, she spent a year in the Narlikar lab at UCSF. As an undergraduate, she did research in a theoretical chemistry lab, and she taught herself LC/MS. She also built the lab's inventory and ordering system."
+  avatar:      /assets/images/404cat.jpg
+  member:      true
+  current:     true
+
+# DRAFT: written from Dr. Greene's notes; student has not reviewed
+tozlovan-gabriela:
+  name:        Gabriela Tozlovan
+  bio:         SF State Scholars (B.S. + M.S.) Student
+  fullbio:     "Gabriela studies how E. coli glutamine synthetase is switched off by adenylation, a chemical modification that controls nitrogen metabolism in bacteria. She uses ensemble modeling of cryo-EM data to see how this modification changes the enzyme's structure."
+  avatar:      /assets/images/404cat.jpg
+  member:      true
+  current:     true
+
+# DRAFT: placeholder; project and bio still needed
+simpson-michael:
+  name:        Michael Simpson
+  bio:         SF State Scholars (B.S. + M.S.) Student
+  fullbio:     "Michael is an SF State Scholars student in the Greene Lab."
   avatar:      /assets/images/404cat.jpg
   member:      true
   current:     true
