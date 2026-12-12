@@ -116,10 +116,4 @@ Many recommendation forms ask me to rate maturity, motivation, communication, an
 5. Send a list of every school or program, with its deadline and how the letter is submitted, at least three weeks before your first deadline.
 6. Send a reminder about one week before each deadline.
 
-### Privacy
-
-Federal privacy law (FERPA) requires your written permission before I include your grades or class rank in a letter. When I agree to write, I'll ask you to confirm this by email. My notes on students are kept confidential.
-
-Most applications ask whether you waive your right to see the letter. Waiving it usually makes a letter more credible to committees, but the choice is yours.
-
 </details>
