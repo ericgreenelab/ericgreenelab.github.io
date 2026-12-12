@@ -45,3 +45,4 @@ Our paper ["{{page.title}}"](https://doi.org/{{page.doi}}) is now published as t
 | Turnover decamer | EMD-70843 | 9OTO |
 | ATP filament | EMD-70842 | 9OTN |
 | R298A decamer | EMD-70844 | 9OTP |
+| Focused refinement of the turnover filament interface, glutamine bound | EMD-77146 | Map only |
