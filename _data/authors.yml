@@ -220,6 +220,33 @@ schlauraff-john:
   member:      true
   current:     true
 
+# DRAFT: written from Dr. Greene's notes; student has not reviewed
+jain-ishika:
+  name:        Ishika Jain
+  bio:         M.S. Student in Chemistry (conc in Biochemistry)
+  fullbio:     "Ishika leads the lab's argininosuccinate synthetase 1 (ASS1) group, which studies how this urea cycle enzyme is regulated. Before joining the Greene Lab, she spent a year in the Narlikar lab at UCSF. As an undergraduate, she did research in a theoretical chemistry lab, and she taught herself LC/MS. She also built the lab's inventory and ordering system."
+  avatar:      /assets/images/404cat.jpg
+  member:      true
+  current:     true
+
+# DRAFT: written from Dr. Greene's notes; student has not reviewed
+tozlovan-gabriela:
+  name:        Gabriela Tozlovan
+  bio:         SF State Scholars (B.S. + M.S.) Student
+  fullbio:     "Gabriela studies how E. coli glutamine synthetase is switched off by adenylation, a chemical modification that controls nitrogen metabolism in bacteria. She uses ensemble modeling of cryo-EM data to see how this modification changes the enzyme's structure."
+  avatar:      /assets/images/404cat.jpg
+  member:      true
+  current:     true
+
+# DRAFT: placeholder; project and bio still needed
+simpson-michael:
+  name:        Michael Simpson
+  bio:         SF State Scholars (B.S. + M.S.) Student
+  fullbio:     "Michael is an SF State Scholars student in the Greene Lab."
+  avatar:      /assets/images/404cat.jpg
+  member:      true
+  current:     true
+
 ## Former members
 
 aho-sophie:
