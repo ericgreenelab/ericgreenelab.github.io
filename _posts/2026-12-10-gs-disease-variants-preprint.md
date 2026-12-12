@@ -9,15 +9,15 @@ authors:
   - Emilio Mejia
   - Markus C. B. Tecson
   - Katherine Martinez
-  - R. Leyva Roman
-  - N. Bazan
+  - Regina Leyva Roman
+  - Nathaniel Bazan
   - Lucky Gurung
   - Hiroki Yamamura
-  - A. Trinh
-  - A. Bhattacharya
+  - Amie Trinh
+  - Anushree Bhattacharya
   - Ryan Leung
   - Rowan Jacobs
-  - Angelika Arada
+  - Angel Arada
   - Andrew A. Bautista
   - Rawan J. Bakhit
   - Tymesha N. Bovell
@@ -50,7 +50,7 @@ tags:
   - structure function
 ---
 
-Our new preprint, ["{{page.title}}"](https://doi.org/{{page.doi}}), is now on *{{page.journal}}*. Congratulations to Emilio and Markus, who led this work, and to everyone in the lab who contributed. Special thanks to the students in the Fall 2023 CHEM 343 course-based research lab, who are co-authors on this paper. Check it out if you are interested in how disease variants change the shape and activity of human glutamine synthetase!
+Our new preprint, ["{{page.title}}"](https://doi.org/{{page.doi}}), is now on *{{page.journal}}*. Congratulations to co-first authors Emilio and Markus and to everyone in the lab who contributed. Special thanks to the students in the Fall 2023 CHEM 343 course-based research lab, who are co-authors on this paper. Check it out if you are interested in how disease variants change the shape and activity of human glutamine synthetase!
 
 {{page.abstract}}
 
